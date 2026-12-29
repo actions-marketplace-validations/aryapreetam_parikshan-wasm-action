@@ -23,7 +23,6 @@ runs:
     - name: Install Playwright & browser dependencies
       shell: bash
       run: |
-        npx playwright install chromium
         sudo npx playwright install-deps chromium
 
     - name: Install display server (Linux only)
